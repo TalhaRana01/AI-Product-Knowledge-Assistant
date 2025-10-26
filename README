@@ -1,0 +1,51 @@
+# 🧠 AI Product Knowledge Assistant
+
+**AI Product Knowledge Assistant** is a Retrieval-Augmented Generation (RAG) based application that retrieves relevant product information from your documents and generates concise, informative answers to user queries.  
+
+It uses a Streamlit frontend, OpenAI GPT API, and Supabase vector database.
+
+---
+
+## 🔹 Features
+
+- AI-powered question answering for product knowledge.
+- RAG-based architecture: context retrieval + LLM generation.
+- Supabase vector database for storing product embeddings.
+- Streamlit-based interactive frontend.
+- Easy to extend for multiple products.
+
+---
+
+## 🛠️ Tech Stack
+
+- **Frontend:** Streamlit  
+- **Backend:** Python  
+- **Database / Vector Store:** Supabase  
+- **AI / Embeddings:** OpenAI GPT + OpenAI Embeddings API  
+- **Environment Management:** `.env` for API keys  
+
+---
+
+## 📁 Folder Structure
+
+```text
+ai-product-knowledge-assistant/
+│
+├── .env                    # API keys (do NOT commit)
+├── requirements.txt        # Python dependencies
+├── app.py                  # Main Streamlit frontend
+│
+├── backend/                # Backend logic
+│   ├── __init__.py
+│   ├── config.py           # Supabase & environment config
+│   ├── embedding.py        # Code to generate embeddings
+│   ├── vector_store.py     # Supabase vector store operations
+│   ├── rag_chain.py        # RAG (retrieve + generate) logic
+│
+├── data/                   # Product documents
+│   └── sample.txt
+│
+└── utils/
+    ├── __init__.py
+    └── helpers.py          # Helper functions
+
